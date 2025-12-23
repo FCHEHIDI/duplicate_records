@@ -1,0 +1,21 @@
+# ===================================
+# Fichiers de travail (pas pour instructeur)
+# ===================================
+
+# Notes et analyses détaillées
+*_NOTES.md
+*_DRAFT.md
+*_ANALYSIS.md
+REVISION_FICHE.md
+
+# ===================================
+# Fichiers techniques standards
+# ===================================
+
+node_modules/
+package-lock.json
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
